@@ -1,0 +1,12 @@
+# Build output
+/build/
+/bin/
+
+# Compiler/Editor noise
+*.o
+*.d
+*.swp
+*.DS_Store
+
+# Test Main
+testing.c
